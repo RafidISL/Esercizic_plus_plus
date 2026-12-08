@@ -31,3 +31,14 @@ add_executable(Esercizio_5
         Esercizio5/Motore.cpp
         Esercizio5/Automobile.cpp
 )
+
+add_executable(Esercizio_6
+        Esercizio6/Main.cpp
+        Esercizio6/Motore.cpp
+        Esercizio6/Automobile.cpp
+)
+
+add_executable(Esercizio_7
+        Esercizio_7/Main.cpp
+        Esercizio_7/Dipendente.cpp
+)
