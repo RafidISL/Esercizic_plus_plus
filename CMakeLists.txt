@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.20)
+
+project(EserciziPolimorfismo)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+
+add_executable(Esercizio_1
+        Esercizio1/Main.cpp
+        Esercizio1/Sensore.cpp
+)
+
+add_executable(Esercizio_2
+        Esercizio2/Main.cpp
+        Esercizio2/Prodotto.cpp
+)
+add_executable(Esercizio_3
+        Esercizio3/Main.cpp
+        Esercizio3/Connessione.cpp
+)
