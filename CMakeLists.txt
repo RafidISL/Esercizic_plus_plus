@@ -20,3 +20,14 @@ add_executable(Esercizio_3
         Esercizio3/Main.cpp
         Esercizio3/Connessione.cpp
 )
+
+add_executable(Esercizio_4
+        Esercizio4/Main.cpp
+        Esercizio4/Calcolatrice.cpp
+)
+
+add_executable(Esercizio_5
+        Esercizio5/Main.cpp
+        Esercizio5/Motore.cpp
+        Esercizio5/Automobile.cpp
+)
